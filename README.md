@@ -1,6 +1,7 @@
 <div align="center">
 
 # Hi, I'm Mohammed Khalid Saleh 👋
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-alawlqi)
 
 **Backend & Flutter Developer | B.Sc. in IT (GPA: 4.37/5.0)**  
@@ -25,6 +26,17 @@ Building scalable RESTful APIs, offline-first Flutter apps, and practical busine
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat&logo=visual-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=flat&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+
+### 🚀 Featured Projects
+
+- **Digital Twin Mall** *(Private Repositories)* — Full-cycle multi-platform e-commerce ecosystem composed of a modular **ASP.NET Core Web API (.NET 8)** backend (Clean Architecture, CQRS, EF Core, JWT/Refresh Tokens, SQL Server) paired with cross-platform **Flutter** apps (Cubit, Dio, offline `sqflite` cart sync) and an admin web dashboard.
+- **Tarheel Bot** *(Private Repository)* — Automated travel-agency & Nusuk portal workflow featuring an Android **Flutter** client (Cubit, `sqflite`, background services, JS injection via `flutter_inappwebview`), a **Python** structured vision service for passport MRZ/text extraction, and a **Node.js** WhatsApp automation bot.
+- **Bastati** — Offline-first micro-vendor inventory and point-of-sale mobile app powered by **Flutter** and **Sqflite**.
+- **Sanad** — Commercial POS, multi-currency inventory, and accounting desktop system built with **C#**, **WinForms**, **Entity Framework 6**, and **SQL Server**.
+- **Abjad** — Interactive Arabic letters and word-spelling learning mobile app for kids built with **Flutter** (MVC).
+
+> *Note: Source repositories for commercial and proprietary systems (such as Digital Twin Mall and Tarheel Bot) are kept **private** to protect intellectual property. Architecture walkthroughs, code samples, and live demos are available upon request during interviews.*
+
 
 ```dart
 class About extends Developer {
